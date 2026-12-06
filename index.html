@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VISABI MARNATURA. Herbolaria, fitoterapia, productos naturales y educación sobre el bienestar integral.">
+    <meta name="theme-color" content="#234c3a">
+    <title>VISABI MARNATURA | Herbolaria y Fitoterapia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="encabezado">
+    <div class="contenedor navegacion">
+        <a href="#inicio" class="logo">VISABI <span>MARNATURA</span></a>
+
+        <nav aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#servicios">Conoce más</a>
+            <a href="#video">Video</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#privacidad">Privacidad</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- PRESENTACIÓN -->
+    <section class="portada" id="inicio">
+        <div class="portada-contenido">
+            <p class="etiqueta">NATURALEZA Y CONOCIMIENTO</p>
+            <h1>VISABI MARNATURA</h1>
+            <h2>Descubre el valor de la herbolaria y la fitoterapia</h2>
+            <p>
+                Un espacio dedicado a conocer, aprender y compartir
+                el maravilloso mundo de las plantas y sus aplicaciones
+                tradicionales.
+            </p>
+            <a href="#nosotros" class="boton">Conócenos</a>
+        </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="seccion contenedor" id="nosotros">
+        <h2>¿Quiénes somos?</h2>
+        <div class="nosotros">
+            <div>
+                <p>
+                    VISABI MARNATURA es un proyecto enfocado en la
+                    herbolaria, la fitoterapia y el conocimiento de
+                    los recursos naturales.
+                </p>
+                <p>
+                    Nuestro propósito es compartir información,
+                    experiencias y conocimientos que permitan
+                    acercar a las personas al mundo de las plantas
+                    desde una perspectiva educativa y responsable.
+                </p>
+                <p>
+                    Creemos que conocer la naturaleza también significa
+                    aprender a valorarla, respetarla y utilizar la
+                    información de manera consciente.
+                </p>
+            </div>
+
+            <div class="imagen-natural" role="img"
+                 aria-label="Ilustración de plantas y naturaleza">
+                <span>🌿</span>
+                <h3>La naturaleza nos enseña</h3>
+                <p>Conocimiento que florece</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="seccion seccion-verde" id="servicios">
+        <div class="contenedor">
+            <h2>Conoce nuestro mundo natural</h2>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <span>🌱</span>
+                    <h3>Herbolaria</h3>
+                    <p>
+                        Conoce las plantas, sus características,
+                        usos tradicionales y su importancia cultural.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <span>🍃</span>
+                    <h3>Fitoterapia</h3>
+                    <p>
+                        Aprende sobre el uso de productos de origen
+                        vegetal y la información que los acompaña.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <span>📚</span>
+                    <h3>Capacitación</h3>
+                    <p>
+                        Comparte conocimientos y descubre nuevas
+                        formas de aprender sobre el mundo natural.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="seccion contenedor" id="video">
+        <h2>Conoce más sobre MARNATURA</h2>
+        <p class="centrado">
+            Te invitamos a conocer nuestro contenido audiovisual.
+        </p>
+
+        <div class="video-contenedor">
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/nK6t7U_KT8s"
+                title="Video de VISABI MARNATURA"
+                allow="accelerometer; autoplay; clipboard-write;
+                encrypted-media; gyroscope; picture-in-picture;
+                web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="seccion seccion-contacto" id="contacto">
+        <div class="contenedor">
+            <h2>¡Nos gustaría conocerte!</h2>
+            <p class="centrado">
+                Envíanos tus dudas, comentarios o solicitudes de información.
+            </p>
+
+            <form
+                id="formularioContacto"
+                action="https://formsubmit.co/visabimarnatura@gmail.com"
+                method="POST">
+
+                <!-- CONFIGURACIÓN DEL ENVÍO -->
+                <input type="hidden" name="_subject"
+                       value="Nuevo mensaje desde VISABI MARNATURA">
+
+                <input type="hidden" name="_template" value="table">
+
+                <input type="text" name="_honey"
+                       class="campo-oculto" tabindex="-1"
+                       autocomplete="off">
+
+                <label for="nombre">Nombre completo:</label>
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Escribe tu nombre"
+                    minlength="2"
+                    maxlength="100"
+                    required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input
+                    type="email"
+                    id="correo"
+                    name="email"
+                    placeholder="ejemplo@correo.com"
+                    maxlength="150"
+                    required>
+
+                <label for="mensaje">Tu mensaje:</label>
+                <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="5"
+                    minlength="5"
+                    maxlength="1500"
+                    placeholder="Escribe aquí tu mensaje..."
+                    required></textarea>
+
+                <div class="consentimiento">
+                    <input
+                        type="checkbox"
+                        id="aceptarPrivacidad"
+                        name="aceptacion_aviso"
+                        value="Acepto el aviso de privacidad"
+                        required>
+
+                    <label for="aceptarPrivacidad">
+                        He leído y acepto el
+                        <a href="#privacidad">Aviso de Privacidad</a>.
+                    </label>
+                </div>
+
+                <button type="submit" class="boton boton-enviar">
+                    Enviar mensaje
+                </button>
+
+                <p class="nota-formulario">
+                    Tus datos serán utilizados únicamente para atender
+                    tu solicitud de contacto.
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- REDES SOCIALES -->
+    <section class="seccion contenedor redes">
+        <h2>Síguenos en nuestras redes sociales</h2>
+
+        <div class="redes-enlaces">
+            <a href="https://www.facebook.com/profile.php?id=100062966034302"
+               target="_blank" rel="noopener noreferrer">
+                Facebook
+            </a>
+
+            <a href="https://www.instagram.com/marnatura_visabi?dmpr=M2M0cXR6d3JkZmpm"
+               target="_blank" rel="noopener noreferrer">
+                Instagram
+            </a>
+        </div>
+
+        <p>
+            Correo electrónico:
+            <a href="mailto:visabimarnatura@gmail.com">
+                visabimarnatura@gmail.com
+            </a>
+        </p>
+    </section>
+
+    <!-- AVISO DE PRIVACIDAD -->
+    <section class="seccion aviso-privacidad" id="privacidad">
+        <div class="contenedor">
+            <h2>Aviso de privacidad integral</h2>
+
+            <p><strong>Última actualización: 6 de diciembre de 2026.</strong></p>
+
+            <h3>1. Responsable del tratamiento de los datos</h3>
+            <p>
+                VISABI MARNATURA es responsable del tratamiento de los
+                datos personales que se recaben mediante este sitio web.
+                Para cualquier asunto relacionado con la privacidad,
+                ponemos a disposición el correo electrónico:
+                <a href="mailto:visabimarnatura@gmail.com">
+                    visabimarnatura@gmail.com
+                </a>.
+            </p>
+
+            <h3>2. Datos personales que se recaban</h3>
+            <p>
+                A través del formulario de contacto podremos solicitar
+                los siguientes datos:
+            </p>
+            <ul>
+                <li>Nombre completo.</li>
+                <li>Correo electrónico.</li>
+                <li>Contenido del mensaje que la persona decida compartir.</li>
+            </ul>
+            <p>
+                No solicitamos intencionalmente datos personales sensibles.
+                Evita incluir información médica, financiera o confidencial
+                en el formulario.
+            </p>
+
+            <h3>3. Finalidades del tratamiento</h3>
+            <p>Los datos serán utilizados para:</p>
+            <ul>
+                <li>Responder preguntas y solicitudes de información.</li>
+                <li>Dar seguimiento a los mensajes recibidos.</li>
+                <li>Atender comentarios relacionados con nuestros contenidos.</li>
+                <li>Mantener comunicación con las personas interesadas.</li>
+            </ul>
+            <p>
+                Los datos no serán utilizados para finalidades distintas
+                sin informar previamente a sus titulares y, cuando
+                corresponda, obtener su consentimiento.
+            </p>
+
+            <h3>4. Protección y almacenamiento de los datos</h3>
+            <p>
+                Los datos enviados mediante el formulario serán recibidos
+                a través del servicio externo FormSubmit y enviados al
+                correo electrónico de VISABI MARNATURA.
+                El tratamiento también puede involucrar las operaciones
+                técnicas necesarias para transmitir el mensaje.
+            </p>
+            <p>
+                Se procurará mantener medidas de seguridad razonables
+                para evitar el acceso, uso o divulgación no autorizados.
+                La información se conservará durante el tiempo necesario
+                para atender la solicitud y cumplir las obligaciones
+                aplicables.
+            </p>
+
+            <h3>5. Transferencia de datos</h3>
+            <p>
+                Para hacer funcionar el formulario se utiliza un proveedor
+                externo de procesamiento de formularios, FormSubmit.
+                Por ello, los datos pueden ser tratados por dicho proveedor
+                conforme a sus condiciones y políticas de privacidad.
+                Puedes consultar su información en
+                <a href="https://formsubmit.co/"
+                   target="_blank" rel="noopener noreferrer">
+                    FormSubmit
+                </a>.
+            </p>
+
+            <h3>6. Derechos ARCO</h3>
+            <p>
+                Las personas titulares pueden ejercer sus derechos de
+                Acceso, Rectificación, Cancelación y Oposición (ARCO)
+                respecto de sus datos personales.
+            </p>
+            <p>
+                Para realizar una solicitud, escribe a
+                <a href="mailto:visabimarnatura@gmail.com">
+                    visabimarnatura@gmail.com
+                </a>, indicando en el asunto:
+                <strong>Solicitud de derechos ARCO</strong>.
+                Describe tu solicitud y proporciona la información
+                necesaria para identificar los datos correspondientes.
+            </p>
+
+            <h3>7. Cambios al aviso de privacidad</h3>
+            <p>
+                VISABI MARNATURA podrá actualizar este aviso cuando
+                resulte necesario. Las modificaciones estarán disponibles
+                en esta misma sección del sitio web.
+            </p>
+
+            <h3>8. Contacto</h3>
+            <p>
+                Para cualquier duda sobre este aviso o el tratamiento
+                de los datos personales, puedes comunicarte a:
+                <a href="mailto:visabimarnatura@gmail.com">
+                    visabimarnatura@gmail.com
+                </a>.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="contenedor">
+        <p>© <span id="anio"></span> VISABI MARNATURA.</p>
+        <p>Herbolaria, fitoterapia y conocimiento natural.</p>
+        <a href="#privacidad">Aviso de privacidad</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
