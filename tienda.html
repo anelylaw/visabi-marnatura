@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda | VISABI MARNATURA</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pagos.css">
+  <script src="pagos.js" defer></script>
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor navegacion">
+    <a href="index.html" class="logo">
+      VISABI <span>MARNATURA</span>
+    </a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#catalogo">Productos</a>
+      <a href="#carrito">Mi carrito</a>
+    </nav>
+  </div>
+</header>
+
+<main class="contenedor tienda">
+
+  <section class="tienda-portada">
+    <p class="etiqueta">NATURALEZA Y CONOCIMIENTO</p>
+    <h1>Nuestra tienda</h1>
+    <p>Conoce nuestros productos herbolarios.</p>
+  </section>
+
+  <section id="catalogo">
+    <h2>Catálogo de productos</h2>
+
+    <div class="productos-grid">
+
+      <article class="producto">
+        <div class="producto-imagen">🌿</div>
+        <h3>Producto herbal de muestra</h3>
+        <p>Presentación de ejemplo para el catálogo.</p>
+        <strong>$120.00 MXN</strong>
+        <button class="boton" data-agregar="M001">
+          Agregar al carrito
+        </button>
+      </article>
+
+      <article class="producto">
+        <div class="producto-imagen">🍃</div>
+        <h3>Mezcla botánica de muestra</h3>
+        <p>Presentación de ejemplo para el catálogo.</p>
+        <strong>$150.00 MXN</strong>
+        <button class="boton" data-agregar="M002">
+          Agregar al carrito
+        </button>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="carrito" class="panel-tienda">
+    <h2>Mi carrito</h2>
+    <div id="lista-carrito">
+      <p>Tu carrito está vacío.</p>
+    </div>
+    <h3>Total: <span id="total-carrito">$0.00</span></h3>
+  </section>
+
+  <section class="panel-tienda" id="checkout">
+    <h2>Finalizar pedido</h2>
+
+    <form id="formularioPedido">
+
+      <label for="nombreCliente">Nombre del cliente</label>
+      <input id="nombreCliente" type="text"
+        required maxlength="80">
+
+      <label for="metodoPago">Método de pago</label>
+      <select id="metodoPago" required>
+        <option value="">Selecciona una opción</option>
+        <option value="Transferencia de prueba">
+          Transferencia (demostración)
+        </option>
+        <option value="Pago al recibir">
+          Pago al recibir (demostración)
+        </option>
+      </select>
+
+      <button type="submit" class="boton">
+        Registrar pedido
+      </button>
+
+    </form>
+
+    <div id="confirmacionPedido" aria-live="polite"></div>
+
+    <p class="aviso-pagos">
+      Este sitio utiliza pagos simulados para fines de demostración.
+      No se realizan cobros reales.
+    </p>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <p>VISABI MARNATURA | Sabiduría ancestral, naturaleza presente</p>
+</footer>
+
+</body>
+</html>
