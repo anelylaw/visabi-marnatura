@@ -1,0 +1,224 @@
+
+/* =================================
+   VISABI MARNATURA
+   ESTILOS DE TIENDA Y PAGOS
+================================= */
+
+:root {
+  --verde: #234c3a;
+  --verde-claro: #e7efe8;
+  --beige: #f5f0e5;
+  --blanco: #ffffff;
+  --texto: #34443a;
+  --borde: #dce4dc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--beige);
+  color: var(--texto);
+  font-family: Arial, sans-serif;
+}
+
+.contenedor {
+  width: min(1100px, 92%);
+  margin: auto;
+}
+
+.encabezado {
+  background: var(--verde);
+  color: white;
+  padding: 18px 0;
+}
+
+.navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #d8e6d7;
+}
+
+.navegacion nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navegacion nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.tienda {
+  padding-top: 35px;
+  padding-bottom: 50px;
+}
+
+.tienda-portada {
+  text-align: center;
+  background: var(--verde-claro);
+  border-radius: 18px;
+  padding: 45px 20px;
+  margin-bottom: 35px;
+}
+
+.tienda-portada h1 {
+  color: var(--verde);
+  font-size: 38px;
+  margin: 10px;
+}
+
+.etiqueta {
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin: 25px 0 40px;
+}
+
+.producto,
+.panel-tienda {
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 15px;
+  padding: 22px;
+  box-shadow: 0 3px 12px #234c3a12;
+}
+
+.producto h3 {
+  color: var(--verde);
+}
+
+.producto-imagen {
+  background: var(--verde-claro);
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  font-size: 55px;
+}
+
+.producto strong {
+  display: block;
+  margin: 15px 0;
+  color: var(--verde);
+}
+
+.boton {
+  display: inline-block;
+  width: 100%;
+  padding: 13px;
+  background: var(--verde);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.boton:hover {
+  background: #356b4d;
+}
+
+.panel-tienda {
+  margin: 25px 0;
+}
+
+.panel-tienda h2 {
+  color: var(--verde);
+}
+
+#formularioPedido {
+  display: grid;
+  gap: 12px;
+}
+
+#formularioPedido input,
+#formularioPedido select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+#lista-carrito {
+  display: grid;
+  gap: 12px;
+}
+
+.item-carrito {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.item-carrito button {
+  border: 0;
+  background: #f5e5df;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.aviso-pagos {
+  font-size: 12px;
+  color: #657568;
+  margin-top: 18px;
+}
+
+#confirmacionPedido {
+  margin-top: 15px;
+  color: var(--verde);
+  font-weight: bold;
+}
+
+.pie {
+  background: var(--verde);
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .navegacion {
+    flex-direction: column;
+  }
+
+  .tienda-portada h1 {
+    font-size: 29px;
+  }
+
+  .item-carrito {
+    flex-wrap: wrap;
+  }
+}
