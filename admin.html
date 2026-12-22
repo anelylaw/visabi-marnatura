@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administración de pedidos | MARNATURA</title>
+  <link rel="stylesheet" href="pagos.css">
+  <style>
+    .admin-contenedor { max-width: 1100px; margin: 30px auto; padding: 20px; }
+    .admin-resumen { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; margin: 20px 0; }
+    .admin-tarjeta { background: #f1f5f0; border-radius: 12px; padding: 18px; }
+    .admin-tarjeta h3 { margin-top: 0; color: #234c3a; }
+    .admin-numero { font-size: 1.7rem; font-weight: bold; color: #234c3a; }
+    .admin-tabla { width: 100%; border-collapse: collapse; min-width: 750px; }
+    .admin-tabla th, .admin-tabla td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
+    .admin-tabla th { background: #234c3a; color: white; }
+    .admin-tabla select { padding: 7px; border-radius: 6px; }
+    .admin-tabla-contenedor { overflow-x: auto; }
+    .admin-aviso { background: #fff4d6; padding: 12px; border-radius: 8px; }
+    .admin-boton { background: #234c3a; color: white; border: 0; padding: 10px 16px; border-radius: 7px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <main class="admin-contenedor">
+    <h1>Panel administrativo MARNATURA</h1>
+    <p>Consulta y seguimiento de los pedidos registrados en la tienda.</p>
+
+    <p class="admin-aviso">
+      Panel de demostración. Los datos se guardan únicamente en este navegador.
+      No registra cobros reales.
+    </p>
+
+    <section class="admin-resumen">
+      <article class="admin-tarjeta">
+        <h3>Total de pedidos</h3>
+        <div class="admin-numero" id="total-pedidos">0</div>
+      </article>
+      <article class="admin-tarjeta">
+        <h3>Pedidos pendientes</h3>
+        <div class="admin-numero" id="pedidos-pendientes">0</div>
+      </article>
+      <article class="admin-tarjeta">
+        <h3>Importe registrado</h3>
+        <div class="admin-numero" id="importe-total">$0.00</div>
+      </article>
+    </section>
+
+    <h2>Pedidos recibidos</h2>
+    <button class="admin-boton" id="actualizar-pedidos" type="button">
+      Actualizar información
+    </button>
+
+    <div class="admin-tabla-contenedor">
+      <table class="admin-tabla">
+        <thead>
+          <tr>
+            <th>Folio</th>
+            <th>Cliente</th>
+            <th>Productos</th>
+            <th>Total</th>
+            <th>Método</th>
+            <th>Estado del pedido</th>
+          </tr>
+        </thead>
+        <tbody id="lista-pedidos">
+          <tr>
+            <td colspan="6">No hay pedidos registrados.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><a href="tienda.html">Volver a la tienda</a></p>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
