@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo | VISABI MARNATURA</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Menú -->
+    <nav class="navbar navbar-expand-lg navbar-dark menu-principal">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                VISABI MARNATURA
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="registro.html">Registro</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="multimedia.html">Multimedia</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado -->
+    <header class="presentacion text-center">
+        <div class="container">
+            <h1>Catálogo MARNATURA</h1>
+            <p class="lead">
+                Descubre nuestro espacio de productos herbolarios
+                y conoce más sobre sus características.
+            </p>
+        </div>
+    </header>
+
+    <!-- Catálogo -->
+    <main class="container seccion">
+
+        <h2 class="text-center">Nuestros productos</h2>
+
+        <p class="text-center">
+            Consulta la siguiente selección ilustrativa de productos.
+        </p>
+
+        <div class="row mt-4">
+
+            <!-- Producto 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="producto-icono text-center">🌼</div>
+                    <div class="card-body text-center">
+                        <h3>Infusión herbal</h3>
+                        <p>
+                            Preparado de plantas para infusión.
+                            Consulta sus ingredientes y recomendaciones
+                            de uso en su etiqueta.
+                        </p>
+                        <span class="badge text-bg-success">
+                            Producto ilustrativo
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="producto-icono text-center">🌿</div>
+                    <div class="card-body text-center">
+                        <h3>Mezcla botánica</h3>
+                        <p>
+                            Selección de ingredientes vegetales.
+                            Su composición debe consultarse
+                            en la presentación correspondiente.
+                        </p>
+                        <span class="badge text-bg-success">
+                            Producto ilustrativo
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="producto-icono text-center">🍃</div>
+                    <div class="card-body text-center">
+                        <h3>Preparado natural</h3>
+                        <p>
+                            Producto de origen vegetal presentado
+                            para consulta dentro del catálogo.
+                        </p>
+                        <span class="badge text-bg-success">
+                            Producto ilustrativo
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Tabla de productos -->
+        <section class="mt-5">
+            <h2 class="text-center">Información del catálogo</h2>
+
+            <div class="table-responsive mt-4">
+                <table class="table table-bordered table-striped
+                              table-hover align-middle">
+
+                    <thead class="table-success">
+                        <tr>
+                            <th scope="col">No.</th>
+                            <th scope="col">Producto</th>
+                            <th scope="col">Categoría</th>
+                            <th scope="col">Presentación</th>
+                            <th scope="col">Disponibilidad</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Infusión herbal</td>
+                            <td>Herbolaria</td>
+                            <td>Por definir</td>
+                            <td>Ejemplo académico</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Mezcla botánica</td>
+                            <td>Fitoterapia</td>
+                            <td>Por definir</td>
+                            <td>Ejemplo académico</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Preparado natural</td>
+                            <td>Herbolaria</td>
+                            <td>Por definir</td>
+                            <td>Ejemplo académico</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+        </section>
+
+        <div class="text-center mt-5">
+            <a href="registro.html" class="btn btn-success btn-lg">
+                Regístrate para conocer más
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie-pagina text-center">
+        <div class="container">
+            <h5>VISABI MARNATURA</h5>
+            <p>Herbolaria, naturaleza y conocimiento.</p>
+            <p>© 2026 VISABI MARNATURA. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>
