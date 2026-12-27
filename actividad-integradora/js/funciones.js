@@ -29,7 +29,7 @@ $(document).ready(function () {
     });
 
 
-    // 3. Actualizar automáticamente el año del sitio
+    // 3. Actualizar automáticamente el año
     let anioActual = new Date().getFullYear();
 
     $(".pie-pagina p").each(function () {
@@ -46,7 +46,7 @@ $(document).ready(function () {
     });
 
 
-    // 4. Cerrar el menú móvil después de seleccionar una opción
+    // 4. Cerrar el menú móvil
     $(".navbar-nav .nav-link").on("click", function () {
 
         let menu = $("#menu");
@@ -74,8 +74,6 @@ $(document).ready(function () {
 
         let encontrados = 0;
 
-
-        // Revisar cada producto de la tabla
         filas.each(function () {
 
             let contenido = $(this).text().toLowerCase();
@@ -94,7 +92,6 @@ $(document).ready(function () {
         });
 
 
-        // Mostrar mensaje cuando no hay coincidencias
         if (encontrados === 0) {
 
             $("#sinResultados").show();
@@ -106,7 +103,6 @@ $(document).ready(function () {
         }
 
 
-        // Mostrar cantidad de resultados
         if (busqueda !== "") {
 
             $("#resultadoBusqueda").text(
@@ -122,7 +118,65 @@ $(document).ready(function () {
     });
 
 
-    // 6. Mensaje de confirmación en la consola
+    // 6. Validación del formulario de registro
+    $("#formularioRegistro").on("submit", function (evento) {
+
+        evento.preventDefault();
+
+        let formulario = this;
+
+        // Comprobar que todos los campos obligatorios sean válidos
+        if (!formulario.checkValidity()) {
+
+            evento.stopPropagation();
+
+            $(formulario).addClass("was-validated");
+
+            $("#mensajeRegistro").hide();
+
+            return;
+
+        }
+
+
+        // Obtener los datos del formulario
+        let nombre = $("#nombre").val().trim();
+
+        let interes = $("#interes").val();
+
+
+        // Mostrar confirmación
+        $("#mensajeRegistro")
+            .removeClass("alert-danger")
+            .addClass("alert-success")
+            .html(
+                "<strong>¡Registro completado!</strong><br>" +
+                "Gracias, " + $("<div>").text(nombre).html() +
+                ". Tu información fue validada correctamente.<br>" +
+                "Tema de interés: " + $("<div>").text(interes).html() + "."
+            )
+            .show();
+
+
+        // Limpiar los campos
+        formulario.reset();
+
+        $(formulario).removeClass("was-validated");
+
+    });
+
+
+    // 7. Limpiar mensajes cuando se reinicia el formulario
+    $("#formularioRegistro").on("reset", function () {
+
+        $("#mensajeRegistro").hide();
+
+        $(this).removeClass("was-validated");
+
+    });
+
+
+    // 8. Mensaje de confirmación en consola
     console.log(
         "VISABI MARNATURA se ha cargado correctamente."
     );
