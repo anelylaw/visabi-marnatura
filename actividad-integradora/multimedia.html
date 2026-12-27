@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Galería multimedia de VISABI MARNATURA sobre herbolaria, fitoterapia y naturaleza.">
+
+    <title>Multimedia | VISABI MARNATURA</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        /* Contenedor vertical para YouTube Shorts */
+        .video-vertical {
+            width: 100%;
+            max-width: 380px;
+            margin: 0 auto;
+        }
+
+        .video-vertical iframe {
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            border: 0;
+            border-radius: 16px;
+        }
+
+        .imagen-galeria {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .seccion-multimedia {
+            margin-bottom: 65px;
+        }
+
+        .tarjeta-multimedia {
+            height: 100%;
+            transition: transform 0.3s ease;
+        }
+
+        .tarjeta-multimedia:hover {
+            transform: translateY(-5px);
+        }
+
+        .bloque-video {
+            background: #f0f6ef;
+            border-radius: 18px;
+            padding: 30px 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark"
+        style="background-color: #244b38;">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                VISABI MARNATURA
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Abrir menú de navegación">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">
+                            Productos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="registro.html">
+                            Registro
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="multimedia.html">
+                            Multimedia
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ENCABEZADO -->
+    <header class="presentacion text-center">
+
+        <div class="container">
+
+            <h1>Explora el mundo natural</h1>
+
+            <p class="lead">
+                Un espacio para descubrir, aprender y compartir
+                conocimientos sobre herbolaria y fitoterapia.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container seccion">
+
+
+        <!-- PRESENTACIÓN -->
+        <section class="text-center seccion-multimedia">
+
+            <h2>Bienvenidos a nuestro espacio multimedia</h2>
+
+            <p class="mt-3">
+                En VISABI MARNATURA creemos que el conocimiento
+                también se comparte mediante imágenes, sonidos
+                y experiencias audiovisuales.
+            </p>
+
+            <p>
+                Explora nuestros recursos y conoce la importancia
+                de las plantas, la biodiversidad y la cultura natural.
+            </p>
+
+        </section>
+
+
+        <!-- VIDEO PROPIO DE YOUTUBE -->
+        <section class="seccion-multimedia">
+
+            <div class="bloque-video text-center">
+
+                <h2 class="mb-3">
+                    🌿 VISABI MARNATURA en video
+                </h2>
+
+                <p class="mb-4">
+                    Conoce nuestro proyecto a través de este
+                    video de presentación.
+                </p>
+
+                <div class="video-vertical">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/nK6t7U_KT8s"
+                        title="Video propio de presentación de VISABI MARNATURA"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+                <p class="mt-3 mb-0">
+                    <a
+                        href="https://youtube.com/shorts/nK6t7U_KT8s"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-success">
+
+                        Ver video directamente en YouTube
+
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALERÍA DE IMÁGENES -->
+        <section class="seccion-multimedia">
+
+            <h2 class="text-center mb-3">
+                🌱 Galería natural
+            </h2>
+
+            <p class="text-center mb-4">
+                La naturaleza es una fuente de biodiversidad,
+                cultura y conocimiento.
+            </p>
+
+            <div class="row g-4">
+
+
+                <!-- IMAGEN 1 -->
+                <div class="col-md-4">
+
+                    <div class="card shadow-sm tarjeta-multimedia">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800"
+                            class="card-img-top imagen-galeria"
+                            alt="Paisaje natural con vegetación"
+                            loading="lazy">
+
+                        <div class="card-body text-center">
+
+                            <h3 class="h5">
+                                Biodiversidad
+                            </h3>
+
+                            <p class="card-text">
+                                La diversidad vegetal contribuye
+                                al equilibrio de los ecosistemas.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGEN 2 -->
+                <div class="col-md-4">
+
+                    <div class="card shadow-sm tarjeta-multimedia">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=800"
+                            class="card-img-top imagen-galeria"
+                            alt="Plantas verdes en macetas"
+                            loading="lazy">
+
+                        <div class="card-body text-center">
+
+                            <h3 class="h5">
+                                Plantas y conocimiento
+                            </h3>
+
+                            <p class="card-text">
+                                El estudio de las plantas permite
+                                conocer sus características.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGEN 3 -->
+                <div class="col-md-4">
+
+                    <div class="card shadow-sm tarjeta-multimedia">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800"
+                            class="card-img-top imagen-galeria"
+                            alt="Bosque con abundante vegetación"
+                            loading="lazy">
+
+                        <div class="card-body text-center">
+
+                            <h3 class="h5">
+                                Naturaleza
+                            </h3>
+
+                            <p class="card-text">
+                                Conservar los espacios naturales
+                                es fundamental para el futuro.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AUDIO -->
+        <section class="seccion-multimedia">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body p-4 text-center">
+
+                    <h2 class="mb-3">
+                        🎧 Escucha y aprende
+                    </h2>
+
+                    <p>
+                        Este espacio permite incorporar un audio
+                        educativo relacionado con la naturaleza.
+                    </p>
+
+                    <audio controls class="w-100">
+
+                        <source
+                            src="audio/naturaleza.mp3"
+                            type="audio/mpeg">
+
+                        Tu navegador no puede reproducir este audio.
+
+                    </audio>
+
+                    <p class="small text-muted mt-2">
+                        Para activar el reproductor, coloca un archivo
+                        llamado naturaleza.mp3 en la carpeta audio.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAPA -->
+        <section class="seccion-multimedia">
+
+            <h2 class="text-center mb-3">
+                📍 Explorando nuestro entorno
+            </h2>
+
+            <p class="text-center mb-4">
+                Consulta este mapa de referencia geográfica
+                de Toluca, Estado de México.
+            </p>
+
+            <div class="ratio ratio-16x9 shadow-sm">
+
+                <iframe
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-99.8%2C19.2%2C-99.4%2C19.6&layer=mapnik"
+                    title="Mapa de referencia de Toluca, Estado de México"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+            <p class="small text-center text-muted mt-2">
+                Fuente cartográfica: OpenStreetMap.
+            </p>
+
+        </section>
+
+
+        <!-- CIERRE -->
+        <section class="text-center mt-5 mb-5">
+
+            <h2>
+                El conocimiento también florece
+            </h2>
+
+            <p>
+                VISABI MARNATURA comparte información sobre
+                herbolaria, fitoterapia y el valor de la naturaleza.
+            </p>
+
+            <a href="productos.html" class="btn btn-success btn-lg">
+                Explorar catálogo
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina text-center">
+
+        <div class="container">
+
+            <p>
+                VISABI MARNATURA | Herbolaria y fitoterapia
+            </p>
+
+            <p>
+                © 2026 VISABI MARNATURA. Todos los derechos reservados.
+            </p>
+
+            <p>
+
+                <a
+                    href="https://www.facebook.com/profile.php?id=100062966034302"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Facebook
+                </a>
+
+                |
+
+                <a
+                    href="https://www.instagram.com/marnatura_visabi/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- LIBRERÍAS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/funciones.js"></script>
+
+</body>
+
+</html>
