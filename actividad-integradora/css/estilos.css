@@ -173,6 +173,290 @@ body {
     color: var(--texto);
 }
 
+/* ==========================================
+   MEJORAS GENERALES DE VISABI MARNATURA
+   ========================================== */
+
+/* Configuración general */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    color: var(--verde-oscuro);
+}
+
+p {
+    line-height: 1.7;
+}
+
+a {
+    transition: color 0.3s ease;
+}
+
+
+/* MENÚ DE NAVEGACIÓN */
+.menu-principal,
+.navbar {
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+    margin: 3px 5px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+
+/* ENCABEZADOS */
+.presentacion {
+    padding: 65px 20px;
+}
+
+.presentacion h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+}
+
+.presentacion p {
+    max-width: 750px;
+    margin: 15px auto 0;
+}
+
+
+/* SECCIONES */
+.seccion {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.seccion h2 {
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+
+/* TARJETAS */
+.card {
+    border: 1px solid #e1e9e1;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(36, 75, 56, 0.12);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card-title {
+    color: var(--verde-oscuro);
+    font-weight: 700;
+}
+
+
+/* ICONOS DE PRODUCTOS */
+.producto-icono {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+
+/* BOTONES */
+.btn-success {
+    background-color: var(--verde-natural);
+    border-color: var(--verde-natural);
+    border-radius: 25px;
+    padding: 10px 22px;
+    font-weight: 600;
+}
+
+.btn-success:hover {
+    background-color: var(--verde-oscuro);
+    border-color: var(--verde-oscuro);
+    transform: translateY(-2px);
+}
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+
+/* FORMULARIOS */
+.form-control,
+.form-select {
+    border-radius: 9px;
+    padding: 11px 13px;
+    border: 1px solid #cbd8cb;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--verde-natural);
+    box-shadow: 0 0 0 0.2rem rgba(71, 120, 90, 0.16);
+}
+
+.form-label {
+    color: var(--verde-oscuro);
+}
+
+.form-check-input:checked {
+    background-color: var(--verde-natural);
+    border-color: var(--verde-natural);
+}
+
+
+/* TABLAS */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: var(--verde-salvia);
+    color: var(--verde-oscuro);
+    vertical-align: middle;
+}
+
+.table td,
+.table th {
+    padding: 13px;
+    vertical-align: middle;
+}
+
+
+/* IMÁGENES */
+img {
+    max-width: 100%;
+}
+
+.card-img-top {
+    width: 100%;
+    object-fit: cover;
+}
+
+
+/* MULTIMEDIA */
+audio {
+    max-width: 650px;
+}
+
+iframe {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background-color: var(--verde-oscuro);
+    color: white;
+    padding: 28px 15px;
+    margin-top: 35px;
+}
+
+.pie-pagina p {
+    margin-bottom: 8px;
+}
+
+.pie-pagina a {
+    color: white;
+    text-decoration: none;
+}
+
+.pie-pagina a:hover {
+    color: var(--verde-salvia);
+    text-decoration: underline;
+}
+
+
+/* ACCESIBILIDAD: MOVIMIENTO REDUCIDO */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+/* ==========================================
+   ADAPTACIÓN A TABLET Y CELULAR
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .presentacion {
+        padding: 45px 15px;
+    }
+
+    .seccion {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+
+    .producto-icono {
+        font-size: 2.5rem;
+    }
+
+    .table td,
+    .table th {
+        padding: 9px;
+        font-size: 0.9rem;
+    }
+
+    .pie-pagina {
+        padding: 22px 12px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .presentacion h1 {
+        font-size: 1.8rem;
+    }
+
+    .presentacion p {
+        font-size: 1rem;
+    }
+
+    .btn-lg {
+        font-size: 1rem;
+    }
+
+    .video-vertical {
+        max-width: 100%;
+    }
+
+}
+
 
     .navbar-brand {
         font-size: 1.1rem;
