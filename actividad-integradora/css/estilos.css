@@ -1,10 +1,10 @@
 
-/* =================================
+/* ==========================================
    VISABI MARNATURA
-   Estilos generales
-================================= */
+   ESTILOS GENERALES
+========================================== */
 
-/* Colores principales */
+/* COLORES PRINCIPALES */
 :root {
     --verde-oscuro: #244b38;
     --verde-natural: #47785a;
@@ -14,175 +14,17 @@
     --texto: #34443a;
 }
 
-/* Configuración general */
+/* CONFIGURACIÓN GENERAL */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: var(--fondo);
     color: var(--texto);
     margin: 0;
     line-height: 1.7;
-}
-
-/* Menú de navegación */
-.menu-principal {
-    background-color: var(--verde-oscuro);
-    padding: 15px 0;
-}
-
-.navbar-brand {
-    letter-spacing: 1px;
-    font-size: 1.3rem;
-}
-
-.nav-link {
-    margin-left: 12px;
-    transition: color 0.3s;
-}
-
-.nav-link:hover {
-    color: #c5e3c9 !important;
-}
-
-/* Presentación principal */
-.presentacion {
-    background: linear-gradient(
-        135deg,
-        #dce9dc,
-        #eef5ec
-    );
-    padding: 100px 20px;
-}
-
-.presentacion h1 {
-    color: var(--verde-oscuro);
-    font-size: 2.7rem;
-    font-weight: bold;
-    margin-bottom: 20px;
-}
-
-.presentacion p {
-    max-width: 750px;
-    margin: 0 auto 25px;
-}
-
-/* Botones */
-.btn-success {
-    background-color: var(--verde-natural);
-    border-color: var(--verde-natural);
-}
-
-.btn-success:hover {
-    background-color: var(--verde-oscuro);
-    border-color: var(--verde-oscuro);
-}
-
-/* Secciones */
-.seccion {
-    padding-top: 65px;
-    padding-bottom: 65px;
-}
-
-.seccion h2 {
-    color: var(--verde-oscuro);
-    font-weight: bold;
-    margin-bottom: 20px;
-}
-
-/* Imagen ilustrativa */
-.imagen-natural {
-    background-color: var(--verde-salvia);
-    border-radius: 20px;
-    padding: 55px 20px;
-    color: var(--verde-oscuro);
-}
-
-.imagen-natural span {
-    font-size: 5rem;
-}
-
-.imagen-natural h3 {
-    margin-top: 15px;
-}
-
-/* Tarjetas */
-.caracteristicas {
-    background-color: var(--verde-salvia);
-}
-
-.card {
-    border: none;
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-}
-
-.card h3 {
-    color: var(--verde-natural);
-    font-size: 1.35rem;
-}
-
-/* Pie de página */
-.pie-pagina {
-    background-color: var(--verde-oscuro);
-    color: var(--blanco);
-    padding: 35px 15px;
-}
-
-.pie-pagina h5 {
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
-/* Adaptación a celulares */
-@media (max-width: 768px) {
-
-    .presentacion {
-        padding: 65px 15px;
-    }
-
-    .presentacion h1 {
-        font-size: 2rem;
-    }
-
-    .seccion {
-        padding-top: 40px;
-        padding-bottom: 40px;
-    }
-   
-/* Catálogo de productos */
-
-.producto-icono {
-    background-color: var(--verde-salvia);
-    padding: 25px;
-    font-size: 4rem;
-}
-
-.table {
-    background-color: var(--blanco);
-}
-
-.table thead th {
-    color: var(--verde-oscuro);
-}
-
-.table tbody td {
-    color: var(--texto);
-}
-
-/* ==========================================
-   MEJORAS GENERALES DE VISABI MARNATURA
-   ========================================== */
-
-/* Configuración general */
-html {
-    scroll-behavior: smooth;
-}
-
-body {
     overflow-x: hidden;
 }
 
@@ -198,15 +40,35 @@ a {
     transition: color 0.3s ease;
 }
 
+img {
+    max-width: 100%;
+}
 
-/* MENÚ DE NAVEGACIÓN */
-.menu-principal,
-.navbar {
+/* ==========================================
+   MENÚ DE NAVEGACIÓN
+========================================== */
+
+.menu-principal {
+    background-color: var(--verde-oscuro);
+    padding: 10px 0;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
 }
 
 .navbar-brand {
     letter-spacing: 0.5px;
+    font-size: 1.3rem;
+    color: var(--blanco);
+}
+
+/* LOGOTIPO MARNATURA */
+.logo-marnatura {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    background-color: var(--blanco);
+    border-radius: 10px;
+    padding: 2px;
+    flex-shrink: 0;
 }
 
 .navbar .nav-link {
@@ -215,71 +77,45 @@ a {
     transition: background-color 0.3s ease;
 }
 
+.nav-link:hover {
+    color: #c5e3c9 !important;
+}
+
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
     background-color: rgba(255, 255, 255, 0.16);
 }
 
+/* ==========================================
+   PRESENTACIÓN PRINCIPAL
+========================================== */
 
-/* ENCABEZADOS */
 .presentacion {
+    background: linear-gradient(
+        135deg,
+        #dce9dc,
+        #eef5ec
+    );
     padding: 65px 20px;
+    text-align: center;
 }
 
 .presentacion h1 {
+    color: var(--verde-oscuro);
     font-size: clamp(2rem, 5vw, 3rem);
     font-weight: 700;
+    margin-bottom: 20px;
 }
 
 .presentacion p {
     max-width: 750px;
-    margin: 15px auto 0;
+    margin: 15px auto 25px;
 }
 
+/* ==========================================
+   BOTONES
+========================================== */
 
-/* SECCIONES */
-.seccion {
-    padding-top: 45px;
-    padding-bottom: 45px;
-}
-
-.seccion h2 {
-    font-weight: 700;
-    margin-bottom: 18px;
-}
-
-
-/* TARJETAS */
-.card {
-    border: 1px solid #e1e9e1;
-    border-radius: 14px;
-    overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(36, 75, 56, 0.12);
-}
-
-.card-body {
-    padding: 24px;
-}
-
-.card-title {
-    color: var(--verde-oscuro);
-    font-weight: 700;
-}
-
-
-/* ICONOS DE PRODUCTOS */
-.producto-icono {
-    font-size: 3rem;
-    margin-bottom: 15px;
-}
-
-
-/* BOTONES */
 .btn-success {
     background-color: var(--verde-natural);
     border-color: var(--verde-natural);
@@ -298,8 +134,130 @@ a {
     transition: all 0.3s ease;
 }
 
+/* ==========================================
+   SECCIONES GENERALES
+========================================== */
 
-/* FORMULARIOS */
+.seccion {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.seccion h2 {
+    color: var(--verde-oscuro);
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* ==========================================
+   AUDIO DE VISABI MARNATURA
+========================================== */
+
+.audio-marnatura {
+    background: linear-gradient(
+        135deg,
+        #dce9dc,
+        #eef5ec
+    );
+    border: 1px solid #cbdcc9;
+    border-radius: 20px;
+    padding: 35px 25px;
+    max-width: 850px;
+    margin: 0 auto;
+    box-shadow: 0 5px 15px rgba(36, 75, 56, 0.08);
+}
+
+.audio-marnatura h2 {
+    color: var(--verde-oscuro);
+}
+
+.audio-marnatura p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.reproductor-audio {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 25px auto 0;
+}
+
+/* ==========================================
+   IMAGEN ILUSTRATIVA
+========================================== */
+
+.imagen-natural {
+    background-color: var(--verde-salvia);
+    border-radius: 20px;
+    padding: 55px 20px;
+    color: var(--verde-oscuro);
+}
+
+.imagen-natural span {
+    font-size: 5rem;
+}
+
+.imagen-natural h3 {
+    margin-top: 15px;
+}
+
+/* ==========================================
+   TARJETAS Y CARACTERÍSTICAS
+========================================== */
+
+.caracteristicas {
+    background-color: var(--verde-salvia);
+}
+
+.card {
+    border: 1px solid #e1e9e1;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(36, 75, 56, 0.12);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card h3,
+.card-title {
+    color: var(--verde-natural);
+    font-weight: 700;
+}
+
+.card h3 {
+    font-size: 1.35rem;
+}
+
+/* ==========================================
+   CATÁLOGO DE PRODUCTOS
+========================================== */
+
+.producto-icono {
+    background-color: var(--verde-salvia);
+    padding: 25px;
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.card-img-top {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* ==========================================
+   FORMULARIOS
+========================================== */
+
 .form-control,
 .form-select {
     border-radius: 9px;
@@ -322,9 +280,12 @@ a {
     border-color: var(--verde-natural);
 }
 
+/* ==========================================
+   TABLAS
+========================================== */
 
-/* TABLAS */
 .table {
+    background-color: var(--blanco);
     border-radius: 10px;
     overflow: hidden;
 }
@@ -335,25 +296,20 @@ a {
     vertical-align: middle;
 }
 
+.table tbody td {
+    color: var(--texto);
+}
+
 .table td,
 .table th {
     padding: 13px;
     vertical-align: middle;
 }
 
+/* ==========================================
+   CONTENIDO MULTIMEDIA
+========================================== */
 
-/* IMÁGENES */
-img {
-    max-width: 100%;
-}
-
-.card-img-top {
-    width: 100%;
-    object-fit: cover;
-}
-
-
-/* MULTIMEDIA */
 audio {
     max-width: 650px;
 }
@@ -363,13 +319,24 @@ iframe {
     border-radius: 12px;
 }
 
+.video-vertical {
+    max-width: 100%;
+}
 
-/* PIE DE PÁGINA */
+/* ==========================================
+   PIE DE PÁGINA
+========================================== */
+
 .pie-pagina {
     background-color: var(--verde-oscuro);
-    color: white;
+    color: var(--blanco);
     padding: 28px 15px;
     margin-top: 35px;
+}
+
+.pie-pagina h5 {
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
 .pie-pagina p {
@@ -377,7 +344,7 @@ iframe {
 }
 
 .pie-pagina a {
-    color: white;
+    color: var(--blanco);
     text-decoration: none;
 }
 
@@ -386,25 +353,9 @@ iframe {
     text-decoration: underline;
 }
 
-
-/* ACCESIBILIDAD: MOVIMIENTO REDUCIDO */
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
-    }
-}
-
-
 /* ==========================================
    ADAPTACIÓN A TABLET Y CELULAR
-   ========================================== */
+========================================== */
 
 @media (max-width: 768px) {
 
@@ -435,6 +386,18 @@ iframe {
         padding: 22px 12px;
     }
 
+    .logo-marnatura {
+        width: 48px;
+        height: 48px;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+    .audio-marnatura {
+        padding: 25px 15px;
+    }
 }
 
 @media (max-width: 480px) {
@@ -455,10 +418,34 @@ iframe {
         max-width: 100%;
     }
 
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    .logo-marnatura {
+        width: 43px;
+        height: 43px;
+    }
+
+    .audio-marnatura h2 {
+        font-size: 1.4rem;
+    }
 }
 
+/* ==========================================
+   ACCESIBILIDAD
+========================================== */
 
-    .navbar-brand {
-        font-size: 1.1rem;
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
