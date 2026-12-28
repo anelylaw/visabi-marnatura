@@ -11,7 +11,7 @@
 
     <title>Multimedia | VISABI MARNATURA</title>
 
-    <!-- Bootstrap -->
+    <!-- Bootstrap CDN -->
     <link
         href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
         rel="stylesheet">
@@ -19,8 +19,15 @@
     <!-- Estilos propios -->
     <link rel="stylesheet" href="css/estilos.css">
 
+    <!-- Estilos específicos de multimedia -->
     <style>
-        /* Contenedor vertical para YouTube Shorts */
+
+        /* Espaciado entre secciones */
+        .seccion-multimedia {
+            margin-bottom: 65px;
+        }
+
+        /* Video vertical de YouTube Shorts */
         .video-vertical {
             width: 100%;
             max-width: 380px;
@@ -34,16 +41,14 @@
             border-radius: 16px;
         }
 
+        /* Galería de imágenes */
         .imagen-galeria {
             width: 100%;
             height: 230px;
             object-fit: cover;
         }
 
-        .seccion-multimedia {
-            margin-bottom: 65px;
-        }
-
+        /* Tarjetas multimedia */
         .tarjeta-multimedia {
             height: 100%;
             transition: transform 0.3s ease;
@@ -53,11 +58,30 @@
             transform: translateY(-5px);
         }
 
+        /* Fondo del apartado de video */
         .bloque-video {
             background: #f0f6ef;
             border-radius: 18px;
             padding: 30px 15px;
         }
+
+        /* Presentación de contenido */
+        .contenido-multimedia {
+            line-height: 1.8;
+        }
+
+        /* Reproductor de audio */
+        .reproductor-audio {
+            max-width: 550px;
+            margin: 0 auto;
+        }
+
+        /* Mapa */
+        .mapa-multimedia {
+            border: 0;
+            border-radius: 12px;
+        }
+
     </style>
 
 </head>
@@ -65,15 +89,24 @@
 <body>
 
     <!-- MENÚ DE NAVEGACIÓN -->
-    <nav class="navbar navbar-expand-lg navbar-dark"
-        style="background-color: #244b38;">
+    <nav class="navbar navbar-expand-lg navbar-dark menu-principal">
 
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="index.html">
+            <a class="navbar-brand fw-bold d-flex align-items-center"
+               href="index.html">
+
+                <!-- LOGOTIPO OFICIAL -->
+                <img
+                    src="img/LOGO.jpeg"
+                    alt="Logotipo VISABI MARNATURA"
+                    class="logo-marnatura me-2">
+
                 VISABI MARNATURA
+
             </a>
 
+            <!-- BOTÓN PARA DISPOSITIVOS MÓVILES -->
             <button
                 class="navbar-toggler"
                 type="button"
@@ -87,6 +120,7 @@
 
             </button>
 
+            <!-- OPCIONES DEL MENÚ -->
             <div class="collapse navbar-collapse" id="menu">
 
                 <ul class="navbar-nav ms-auto">
@@ -110,7 +144,9 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="multimedia.html">
+                        <a class="nav-link active"
+                           href="multimedia.html"
+                           aria-current="page">
                             Multimedia
                         </a>
                     </li>
@@ -142,7 +178,7 @@
 
 
     <!-- CONTENIDO PRINCIPAL -->
-    <main class="container seccion">
+    <main class="container seccion contenido-multimedia">
 
 
         <!-- PRESENTACIÓN -->
@@ -192,6 +228,7 @@
                 </div>
 
                 <p class="mt-3 mb-0">
+
                     <a
                         href="https://youtube.com/shorts/nK6t7U_KT8s"
                         target="_blank"
@@ -201,6 +238,7 @@
                         Ver video directamente en YouTube
 
                     </a>
+
                 </p>
 
             </div>
@@ -330,15 +368,19 @@
                         educativo relacionado con la naturaleza.
                     </p>
 
-                    <audio controls class="w-100">
+                    <div class="reproductor-audio">
 
-                        <source
-                            src="audio/naturaleza.mp3"
-                            type="audio/mpeg">
+                        <audio controls class="w-100">
 
-                        Tu navegador no puede reproducir este audio.
+                            <source
+                                src="audio/naturaleza.mp3"
+                                type="audio/mpeg">
 
-                    </audio>
+                            Tu navegador no puede reproducir este audio.
+
+                        </audio>
+
+                    </div>
 
                     <p class="small text-muted mt-2">
                         Para activar el reproductor, coloca un archivo
@@ -367,6 +409,7 @@
             <div class="ratio ratio-16x9 shadow-sm">
 
                 <iframe
+                    class="mapa-multimedia"
                     src="https://www.openstreetmap.org/export/embed.html?bbox=-99.8%2C19.2%2C-99.4%2C19.6&layer=mapnik"
                     title="Mapa de referencia de Toluca, Estado de México"
                     loading="lazy">
@@ -395,6 +438,11 @@
 
             <a href="productos.html" class="btn btn-success btn-lg">
                 Explorar catálogo
+            </a>
+
+            <a href="registro.html"
+               class="btn btn-outline-success btn-lg ms-2">
+                Registrarme
             </a>
 
         </section>
@@ -440,7 +488,7 @@
     </footer>
 
 
-    <!-- LIBRERÍAS -->
+    <!-- LIBRERÍAS Y SCRIPTS -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
