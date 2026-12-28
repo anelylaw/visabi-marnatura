@@ -19,11 +19,19 @@
 <body>
 
     <!-- MENÚ DE NAVEGACIÓN -->
-    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #244b38;">
+    <nav class="navbar navbar-expand-lg navbar-dark menu-principal">
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="index.html">
+            <a class="navbar-brand fw-bold d-flex align-items-center"
+               href="index.html">
+
+                <!-- LOGOTIPO -->
+                <img src="img/LOGO.jpeg"
+                     alt="Logotipo VISABI MARNATURA"
+                     class="logo-marnatura me-2">
+
                 VISABI MARNATURA
+
             </a>
 
             <button
@@ -47,7 +55,8 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="productos.html">Productos</a>
+                        <a class="nav-link active" href="productos.html"
+                           aria-current="page">Productos</a>
                     </li>
 
                     <li class="nav-item">
@@ -64,7 +73,6 @@
         </div>
     </nav>
 
-
     <!-- ENCABEZADO -->
     <header class="presentacion text-center">
         <div class="container">
@@ -78,7 +86,6 @@
 
         </div>
     </header>
-
 
     <!-- PRESENTACIÓN DE PRODUCTOS -->
     <main class="container seccion">
@@ -94,7 +101,6 @@
                 productos de inspiración natural. Consulta las
                 siguientes propuestas ilustrativas.
             </p>
-
 
             <!-- TARJETAS DE PRODUCTOS -->
             <div class="row g-4">
@@ -129,7 +135,6 @@
 
                 </div>
 
-
                 <!-- PRODUCTO 2 -->
                 <div class="col-md-4">
 
@@ -159,7 +164,6 @@
                     </div>
 
                 </div>
-
 
                 <!-- PRODUCTO 3 -->
                 <div class="col-md-4">
@@ -195,7 +199,6 @@
 
         </section>
 
-
         <!-- TABLA Y BUSCADOR -->
         <section class="mt-5">
 
@@ -207,7 +210,6 @@
                 Consulta los datos de los productos y utiliza
                 el buscador para localizar información.
             </p>
-
 
             <!-- BUSCADOR INTERACTIVO -->
             <div class="row justify-content-center mt-4 mb-3">
@@ -234,14 +236,12 @@
 
             </div>
 
-
             <!-- RESULTADOS DE BÚSQUEDA -->
             <p
                 id="resultadoBusqueda"
                 class="text-center text-success fw-bold"
                 aria-live="polite">
             </p>
-
 
             <!-- TABLA -->
             <div class="table-responsive">
@@ -259,7 +259,6 @@
                         </tr>
 
                     </thead>
-
 
                     <tbody id="tablaProductos">
 
@@ -287,7 +286,6 @@
                             <td>Por definir</td>
                         </tr>
 
-
                         <!-- MENSAJE SIN RESULTADOS -->
                         <tr id="sinResultados" style="display: none;">
 
@@ -304,7 +302,6 @@
             </div>
 
         </section>
-
 
         <!-- INVITACIÓN AL REGISTRO -->
         <section class="text-center mt-5 mb-5">
@@ -325,7 +322,6 @@
         </section>
 
     </main>
-
 
     <!-- PIE DE PÁGINA -->
     <footer class="pie-pagina text-center">
@@ -362,7 +358,6 @@
 
     </footer>
 
-
     <!-- LIBRERÍAS Y SCRIPTS -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
@@ -372,4 +367,3 @@
 
 </body>
 </html>
-
